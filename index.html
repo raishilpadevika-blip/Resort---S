@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resort-S</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Resort-S.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#food">Dining</a></li>
+                <li><a href="#booking" class="btn-book-nav">Book Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h1>Experience Unrivaled Luxury</h1>
+            <p>Your sanctuary of peace, elegance, and breathtaking beauty.</p>
+            <a href="#rooms" class="btn btn-primary">Discover More</a>
+        </div>
+    </header>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Our Premium Suites</h2>
+                <p>Designed for comfort, crafted for elegance.</p>
+            </div>
+            <div class="grid cards-3 rooms-grid">
+                <!-- Room 1 -->
+                <div class="card reveal fade-up">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ocean View Villa</h3>
+                        <p>Wake up to the sound of waves and panoramic ocean vistas in our signature coastal villa.</p>
+                        <ul class="features">
+                            <li><i class="fas fa-bed"></i> King Bed</li>
+                            <li><i class="fas fa-bath"></i> Jacuzzi</li>
+                            <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="price">$450<span>/night</span></span>
+                            <a href="#booking" class="btn btn-outline">Book</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 2 -->
+                <div class="card reveal fade-up delay-1">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1590490359683-658d3d23f972?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Presidential Suite</h3>
+                        <p>The ultimate luxury experience with an expansive living area and premium concierge service.
+                        </p>
+                        <ul class="features">
+                            <li><i class="fas fa-bed"></i> 2 King Beds</li>
+                            <li><i class="fas fa-concierge-bell"></i> Butler</li>
+                            <li><i class="fas fa-tv"></i> Cinema</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="price">$850<span>/night</span></span>
+                            <a href="#booking" class="btn btn-outline">Book</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 3 -->
+                <div class="card reveal fade-up delay-2">
+                    <div class="card-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Garden Retreat</h3>
+                        <p>Immerse yourself in lush, tranquil greenery with your own private tropical courtyard.</p>
+                        <ul class="features">
+                            <li><i class="fas fa-bed"></i> Queen Bed</li>
+                            <li><i class="fas fa-tree"></i> Private Garden</li>
+                            <li><i class="fas fa-coffee"></i> Minibar</li>
+                        </ul>
+                        <div class="card-footer">
+                            <span class="price">$320<span>/night</span></span>
+                            <a href="#booking" class="btn btn-outline">Book</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities / Gym / Pool Section -->
+    <section id="amenities" class="section bg-light">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>World-Class Amenities</h2>
+                <p>Rejuvenate your body and mind with our exclusive facilities.</p>
+            </div>
+
+            <div class="split-layout reveal fade-left">
+                <!-- Gym -->
+                <div class="split-text">
+                    <h3>State-of-the-Art Gym</h3>
+                    <p>Maintain your fitness routine in our fully equipped, panoramic glass-wall gymnasium offering
+                        breathtaking resort views and cutting-edge machinery.</p>
+                    <ul class="amenity-list">
+                        <li><i class="fas fa-check"></i> Cardio & Weight Training</li>
+                        <li><i class="fas fa-check"></i> Personal Trainers Available</li>
+                        <li><i class="fas fa-check"></i> Yoga & Pilates Studio</li>
+                        <li><i class="fas fa-check"></i> Open 24/7</li>
+                    </ul>
+                </div>
+                <div class="split-img gym-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+            </div>
+
+            <div class="split-layout reverse reveal fade-right" id="pool">
+                <!-- Pool -->
+                <div class="split-text">
+                    <h3>Infinity Swimming Pool</h3>
+                    <p>Dive into serenity. Our iconic infinity pool merges seamlessly with the horizon, offering a
+                        surreal swimming experience.</p>
+                    <ul class="amenity-list">
+                        <li><i class="fas fa-check"></i> Temperature Controlled</li>
+                        <li><i class="fas fa-check"></i> Swim-up Bar</li>
+                        <li><i class="fas fa-check"></i> Private Cabanas</li>
+                        <li><i class="fas fa-check"></i> Sunset Deck</li>
+                    </ul>
+                </div>
+                <div class="split-img pool-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1572331165267-854da2b10ccc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Section -->
+    <section id="food" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Culinary Excellence</h2>
+                <p>Taste the symphony of flavors curated by our award-winning chefs.</p>
+            </div>
+            <div class="grid cards-2 food-grid">
+                <div class="food-card reveal fade-up">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Fine Dining">
+                    <div class="food-content">
+                        <h3>The Azure Restaurant</h3>
+                        <p>Enjoy international cuisine with locally sourced ingredients while gazing at the ocean.</p>
+                    </div>
+                </div>
+                <div class="food-card reveal fade-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Buffet & Breakfast">
+                    <div class="food-content">
+                        <h3>Morning Dew Cafe</h3>
+                        <p>Start your day with an artisanal breakfast, fresh pastries, and premium roasted coffee.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section booking-section">
+        <div class="container">
+            <div class="booking-wrapper reveal fade-up">
+                <div class="booking-info">
+                    <h2>Reserve Your Stay</h2>
+                    <p>Experience the perfect getaway at <Resort-S></Resort-S>. Book directly with us to enjoy exclusive
+                        perks and the best rates guaranteed.</p>
+                    <div class="contact-details">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> reservations@Resort-S.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 1 Paradise Blvd, Ocean City</p>
+                    </div>
+                </div>
+                <div class="booking-form-container">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="checkin">Check-in</label>
+                                <input type="date" id="checkin" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="checkout">Check-out</label>
+                                <input type="date" id="checkout" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="guests">Guests</label>
+                                <select id="guests" required>
+                                    <option value="1">1 Person</option>
+                                    <option value="2" selected>2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4+ People</option>
+                                </select>
+                            </div>
+                            <div class="form-group half">
+                                <label for="room-type">Room Type</label>
+                                <select id="room-type" required>
+                                    <option value="ocean">Ocean View Villa</option>
+                                    <option value="presidential">Presidential Suite</option>
+                                    <option value="garden">Garden Retreat</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Resort-S<span>.</span></h3>
+                    <p>Redefining luxury living and holistic wellness since 1995. Come visit our sanctuary.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rooms">Rooms & Suites</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#food">Dining</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Resort-S. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
